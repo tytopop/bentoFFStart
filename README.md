@@ -270,3 +270,9 @@ that you can change in the `config.js` file:
 ```
 
 ![](assets/img/darkMode.png)
+
+## Credential safety / Безопасность ключей
+
+Do not commit API keys or publish them in browser configuration. Weather stays disabled when no local key is configured and does not request geolocation. Previously committed weather keys must be revoked in the provider account; removing them here does not remove Git history. For a public deployment, use a server-side integration.
+
+Не добавляйте API-ключи в Git или публичный JavaScript. Без локального ключа погода отключена и геолокация не запрашивается. Ранее опубликованные ключи нужно отозвать в кабинете провайдера: удаление из текущего файла не удаляет историю Git. Для публичного сайта используйте серверную интеграцию.

@@ -16,7 +16,11 @@ var tempUnit = CONFIG.weatherUnit;
 
 const KELVIN = 273.15;
 const key = `${CONFIG.weatherKey}`;
-setPosition();
+if (key.trim()) {
+	setPosition();
+} else {
+	descElement.textContent = 'Weather not configured / Погода не настроена';
+}
 
 function setPosition(position) {
 	if (!CONFIG.trackLocation || !navigator.geolocation) {
